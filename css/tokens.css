@@ -1,0 +1,117 @@
+/* Riqueza — Design Tokens
+   Palette, type scale, spacing, radii, shadows, motion.
+   All UI in this demo references these variables. */
+
+:root {
+  /* ===== Core palette ===== */
+  --c-hueso:   #F5ECDD;  /* primary bg */
+  --c-barro:   #BF5638;  /* primary brand */
+  --c-oro:     #D89A2A;  /* prosperity / highlights */
+  --c-selva:   #1E4D3A;  /* trust anchor */
+  --c-cafe:    #2A2018;  /* text */
+
+  /* ===== Celebration accents (milestones only) ===== */
+  --c-cielo:   #2D7DD2;
+  --c-fiesta:  #D43F73;
+  --c-triunfo: #43A85B;
+
+  /* ===== Neutrals ===== */
+  --c-piedra:  #8A8073;
+  --c-arena:   #D9D2C5;
+  --c-niebla:  #EDE7DB;
+  --c-blanco:  #FFFFFF;
+
+  /* ===== Tinted derivatives ===== */
+  --c-barro-soft:  #E2B9AC;
+  --c-selva-soft:  #C7D5CD;
+  --c-oro-soft:    #F2DDB3;
+  --c-cafe-50:     rgba(42, 32, 24, 0.50);
+  --c-cafe-20:     rgba(42, 32, 24, 0.20);
+  --c-cafe-08:     rgba(42, 32, 24, 0.08);
+
+  /* ===== Semantic tokens ===== */
+  --bg:            var(--c-hueso);
+  --bg-card:       #FBF6EC;
+  --bg-elevated:   var(--c-blanco);
+  --bg-inverse:    var(--c-selva);
+  --text:          var(--c-cafe);
+  --text-muted:    var(--c-piedra);
+  --text-on-dark:  var(--c-hueso);
+  --border:        var(--c-arena);
+  --border-strong: #C4B9A4;
+
+  /* Calm gain/loss — paired with icon + label */
+  --gain:  var(--c-triunfo);
+  --loss:  var(--c-barro);
+
+  /* ===== Typography ===== */
+  --ff-serif: "Piazzolla", Georgia, "Times New Roman", serif;
+  --ff-sans:  "Archivo", "Helvetica Neue", Arial, sans-serif;
+
+  /* Type scale (mobile-first; serif for emotional headers, sans for everything else) */
+  --fs-display: 44px;
+  --fs-h1:      32px;
+  --fs-h2:      24px;
+  --fs-h3:      19px;
+  --fs-body:    16px;
+  --fs-small:   14px;
+  --fs-caption: 12px;
+
+  --lh-display: 1.05;
+  --lh-h1:      1.1;
+  --lh-h2:      1.15;
+  --lh-h3:      1.2;
+  --lh-body:    1.5;
+  --lh-caption: 1.4;
+
+  --fw-regular: 400;
+  --fw-medium:  500;
+  --fw-semibold:600;
+  --fw-bold:    700;
+
+  /* ===== Spacing scale (4px base) ===== */
+  --sp-1:  4px;
+  --sp-2:  8px;
+  --sp-3:  12px;
+  --sp-4:  16px;
+  --sp-5:  20px;
+  --sp-6:  24px;
+  --sp-7:  32px;
+  --sp-8:  40px;
+  --sp-9:  56px;
+
+  /* ===== Radii ===== */
+  --r-sm: 8px;
+  --r-md: 14px;
+  --r-lg: 20px;
+  --r-xl: 28px;
+  --r-pill: 999px;
+  --r-phone: 44px;
+
+  /* ===== Shadows ===== */
+  --shadow-card:    0 1px 2px rgba(42, 32, 24, 0.06), 0 4px 12px rgba(42, 32, 24, 0.05);
+  --shadow-raised:  0 4px 14px rgba(42, 32, 24, 0.10);
+  --shadow-phone:   0 30px 80px rgba(42, 32, 24, 0.18), 0 8px 24px rgba(42, 32, 24, 0.12);
+  --shadow-sheet:   0 -8px 28px rgba(42, 32, 24, 0.14);
+
+  /* ===== Motion ===== */
+  --t-fast:   140ms;
+  --t-base:   240ms;
+  --t-slow:   420ms;
+  --ease-out: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+
+  /* ===== Layout ===== */
+  --phone-w: 390px;
+  --phone-h: 844px;
+  --tabbar-h: 76px;
+  --header-h: 56px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --t-fast: 1ms;
+    --t-base: 1ms;
+    --t-slow: 1ms;
+  }
+}

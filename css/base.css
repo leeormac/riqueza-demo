@@ -1,0 +1,261 @@
+/* Riqueza — Base styles
+   Reset, typography, the desktop backdrop + centered phone frame,
+   and the in-phone app shell (header, scroll body, tab bar slot). */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: var(--ff-sans);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--text);
+  background:
+    radial-gradient(1200px 800px at 20% 0%, var(--c-niebla) 0%, transparent 60%),
+    radial-gradient(1000px 700px at 100% 100%, var(--c-arena) 0%, transparent 55%),
+    var(--c-hueso);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button, input, select, textarea {
+  font: inherit;
+  color: inherit;
+}
+
+img, svg, video { display: block; max-width: 100%; }
+
+a { color: inherit; text-decoration: none; }
+
+h1, h2, h3, h4, p { margin: 0; }
+
+h1, h2, .display, .serif {
+  font-family: var(--ff-serif);
+  font-weight: var(--fw-semibold);
+  letter-spacing: -0.01em;
+}
+
+.display { font-size: var(--fs-display); line-height: var(--lh-display); }
+h1 { font-size: var(--fs-h1); line-height: var(--lh-h1); }
+h2 { font-size: var(--fs-h2); line-height: var(--lh-h2); }
+h3 {
+  font-family: var(--ff-sans);
+  font-weight: var(--fw-semibold);
+  font-size: var(--fs-h3);
+  line-height: var(--lh-h3);
+  letter-spacing: -0.005em;
+}
+
+.muted { color: var(--text-muted); }
+.small { font-size: var(--fs-small); }
+.caption { font-size: var(--fs-caption); line-height: var(--lh-caption); color: var(--text-muted); }
+
+/* Money / figures — tabular lining numerals */
+.money, .num {
+  font-family: var(--ff-sans);
+  font-feature-settings: "tnum" 1, "lnum" 1;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+/* ============== Desktop backdrop ============== */
+.stage {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+  position: relative;
+}
+
+.stage-meta {
+  position: fixed;
+  top: 24px;
+  left: 24px;
+  font-family: var(--ff-serif);
+  font-size: 22px;
+  color: var(--c-selva);
+  letter-spacing: -0.01em;
+  pointer-events: none;
+  user-select: none;
+}
+.stage-meta .dot {
+  color: var(--c-barro);
+}
+.stage-tag {
+  position: fixed;
+  bottom: 18px;
+  left: 0; right: 0;
+  text-align: center;
+  font-size: 12px;
+  color: var(--c-piedra);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* ============== Phone frame ============== */
+.phone {
+  width: var(--phone-w);
+  height: var(--phone-h);
+  background: var(--c-cafe);
+  border-radius: var(--r-phone);
+  padding: 12px;
+  box-shadow: var(--shadow-phone);
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.phone::before {
+  /* speaker */
+  content: "";
+  position: absolute;
+  top: 22px; left: 50%;
+  width: 110px; height: 28px;
+  border-radius: var(--r-pill);
+  background: #000;
+  transform: translateX(-50%);
+  z-index: 5;
+  pointer-events: none;
+}
+
+.screen {
+  width: 100%;
+  height: 100%;
+  border-radius: calc(var(--r-phone) - 12px);
+  background: var(--bg);
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ============== App shell inside phone ============== */
+.app-header {
+  height: var(--header-h);
+  padding: 12px 16px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: 0 0 auto;
+}
+
+.app-header .wordmark {
+  font-family: var(--ff-serif);
+  font-size: 22px;
+  color: var(--c-selva);
+  letter-spacing: -0.01em;
+  cursor: pointer;
+}
+.app-header .wordmark::first-letter { color: var(--c-barro); }
+
+.app-header .avatar {
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(140deg, var(--c-oro), var(--c-barro));
+  color: var(--c-hueso);
+  display: grid; place-items: center;
+  font-weight: var(--fw-semibold);
+  font-size: 14px;
+  cursor: pointer;
+  border: 2px solid var(--bg-card);
+  box-shadow: var(--shadow-card);
+}
+.app-header .avatar:focus-visible { outline: 2px solid var(--c-selva); outline-offset: 2px; }
+
+.app-body {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 12px 16px calc(var(--tabbar-h) + 24px);
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  position: relative;
+}
+
+.app-body::-webkit-scrollbar { width: 0; height: 0; }
+
+/* Screens that fill height (onboarding hero, etc.) skip the tab bar */
+.app-body.no-tabs { padding-bottom: 24px; }
+
+/* ============== Screen transitions ============== */
+.view {
+  animation: viewIn var(--t-base) var(--ease-out) both;
+}
+@keyframes viewIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.view-stack {
+  position: relative;
+}
+
+/* ============== Utility layout ============== */
+.stack { display: flex; flex-direction: column; }
+.row { display: flex; align-items: center; }
+.row.between { justify-content: space-between; }
+.row.center { justify-content: center; }
+.wrap { flex-wrap: wrap; }
+
+.gap-1 { gap: var(--sp-1); }
+.gap-2 { gap: var(--sp-2); }
+.gap-3 { gap: var(--sp-3); }
+.gap-4 { gap: var(--sp-4); }
+.gap-5 { gap: var(--sp-5); }
+.gap-6 { gap: var(--sp-6); }
+
+.mt-1 { margin-top: var(--sp-1); }
+.mt-2 { margin-top: var(--sp-2); }
+.mt-3 { margin-top: var(--sp-3); }
+.mt-4 { margin-top: var(--sp-4); }
+.mt-5 { margin-top: var(--sp-5); }
+.mt-6 { margin-top: var(--sp-6); }
+.mt-7 { margin-top: var(--sp-7); }
+.mb-2 { margin-bottom: var(--sp-2); }
+.mb-3 { margin-bottom: var(--sp-3); }
+.mb-4 { margin-bottom: var(--sp-4); }
+.mb-6 { margin-bottom: var(--sp-6); }
+
+.center-text { text-align: center; }
+.grow { flex: 1 1 auto; }
+.shrink-0 { flex-shrink: 0; }
+
+/* Focus visible across all interactive elements */
+:focus { outline: none; }
+:focus-visible {
+  outline: 2px solid var(--c-selva);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Skinny scroll on inner scroll regions */
+.scroll-inner {
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+
+/* Hide visually but stay accessible to screen readers */
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Responsive: shrink the phone on small windows */
+@media (max-width: 480px) {
+  .phone {
+    width: 100vw;
+    height: 100vh;
+    padding: 0;
+    border-radius: 0;
+  }
+  .phone::before { display: none; }
+  .screen { border-radius: 0; }
+  .stage { padding: 0; }
+  .stage-meta, .stage-tag { display: none; }
+}

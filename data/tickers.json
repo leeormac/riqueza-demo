@@ -1,0 +1,110 @@
+[
+  {
+    "ticker": "VOO",
+    "nombre": "S&P 500 (Vanguard)",
+    "tipo": "ETF",
+    "clase": "Acciones EE.UU.",
+    "riesgo": "medio",
+    "descripcion": "Un solo fondo que reúne a las 500 empresas más grandes de Estados Unidos. Una forma simple de invertir poco a poco en toda la economía del país.",
+    "colorTag": "#1E4D3A"
+  },
+  {
+    "ticker": "VTI",
+    "nombre": "Mercado total EE.UU. (Vanguard)",
+    "tipo": "ETF",
+    "clase": "Acciones EE.UU.",
+    "riesgo": "medio",
+    "descripcion": "Incluye prácticamente todas las empresas que cotizan en Estados Unidos, grandes y pequeñas. Diversificación amplia en un solo paso.",
+    "colorTag": "#43A85B"
+  },
+  {
+    "ticker": "VXUS",
+    "nombre": "Internacional (Vanguard)",
+    "tipo": "ETF",
+    "clase": "Acciones internacionales",
+    "riesgo": "medio",
+    "descripcion": "Empresas grandes fuera de Estados Unidos: Europa, Asia, América Latina. Te ayuda a no depender de una sola economía.",
+    "colorTag": "#2D7DD2"
+  },
+  {
+    "ticker": "BND",
+    "nombre": "Bonos EE.UU. (Vanguard)",
+    "tipo": "ETF",
+    "clase": "Bonos",
+    "riesgo": "bajo",
+    "descripcion": "Prestas dinero al gobierno y a empresas estables a cambio de pagos periódicos. Suele moverse menos que las acciones; añade calma a tu cartera.",
+    "colorTag": "#8A8073"
+  },
+  {
+    "ticker": "SCHD",
+    "nombre": "Dividendos (Schwab)",
+    "tipo": "ETF",
+    "clase": "Dividendos EE.UU.",
+    "riesgo": "medio",
+    "descripcion": "Empresas estadounidenses que reparten dividendos a sus accionistas cada cierto tiempo. Bueno para quienes buscan crecimiento con ingresos.",
+    "colorTag": "#D89A2A"
+  },
+  {
+    "ticker": "AAPL",
+    "nombre": "Apple",
+    "tipo": "Acción",
+    "clase": "Tecnología",
+    "riesgo": "medio-alto",
+    "descripcion": "Fabricante del iPhone, Mac y servicios. Acciones individuales suben y bajan más que un fondo; mejor en cantidades pequeñas.",
+    "colorTag": "#2A2018"
+  },
+  {
+    "ticker": "MSFT",
+    "nombre": "Microsoft",
+    "tipo": "Acción",
+    "clase": "Tecnología",
+    "riesgo": "medio-alto",
+    "descripcion": "Software, nube e inteligencia artificial. Una de las empresas más grandes del mundo; aun así, una acción sola siempre tiene más altibajos que un fondo.",
+    "colorTag": "#1E4D3A"
+  },
+  {
+    "ticker": "KO",
+    "nombre": "Coca-Cola",
+    "tipo": "Acción",
+    "clase": "Consumo",
+    "riesgo": "medio",
+    "descripcion": "Bebidas conocidas en todo el mundo. Tradicionalmente paga dividendos; no busques crecimiento explosivo, busca constancia.",
+    "colorTag": "#BF5638"
+  },
+  {
+    "ticker": "PG",
+    "nombre": "Procter & Gamble",
+    "tipo": "Acción",
+    "clase": "Consumo",
+    "riesgo": "medio",
+    "descripcion": "Productos de cuidado del hogar y personal que se venden en buenos y malos momentos. Empresa estable y madura.",
+    "colorTag": "#2D7DD2"
+  },
+  {
+    "ticker": "JNJ",
+    "nombre": "Johnson & Johnson",
+    "tipo": "Acción",
+    "clase": "Salud",
+    "riesgo": "medio",
+    "descripcion": "Salud, farmacéutica y productos para bebés. Sector más resistente cuando la economía se enfría.",
+    "colorTag": "#43A85B"
+  },
+  {
+    "ticker": "V",
+    "nombre": "Visa",
+    "tipo": "Acción",
+    "clase": "Pagos / Finanzas",
+    "riesgo": "medio",
+    "descripcion": "Red de pagos que cobra una pequeña parte de muchas transacciones del mundo. Le va bien cuando la gente sigue gastando.",
+    "colorTag": "#D89A2A"
+  },
+  {
+    "ticker": "DIS",
+    "nombre": "Disney",
+    "tipo": "Acción",
+    "clase": "Entretenimiento",
+    "riesgo": "medio-alto",
+    "descripcion": "Parques, películas y streaming. Más sensible a la economía; recuerda: una acción individual es para acompañar, no para apoyar toda tu cartera.",
+    "colorTag": "#D43F73"
+  }
+]

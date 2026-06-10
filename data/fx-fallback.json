@@ -1,0 +1,10 @@
+{
+  "asOf": "2026-05-31",
+  "note": "Tasa USD→HNL de respaldo cuando el endpoint live falla. Verificar y actualizar de vez en cuando.",
+  "base": "USD",
+  "rates": {
+    "HNL": 24.80,
+    "MXN": 18.05,
+    "GTQ":  7.80
+  }
+}

@@ -1,0 +1,140 @@
+[
+  {
+    "id": "leccion-01",
+    "titulo": "¿Qué es invertir? (y por qué no es apostar)",
+    "resumen": "La diferencia entre apostar y sembrar. Por qué la paciencia gana.",
+    "cuerpo": "Apostar es poner dinero esperando un golpe de suerte. Invertir es algo muy distinto: es comprar pedacitos de empresas que producen valor todos los días, y dejar que ese valor crezca con el tiempo. No buscas que algo se dispare mañana. Buscas que, paso a paso, tu dinero trabaje para ti y para los tuyos. En Riqueza pensamos en invertir como sembrar: hoy plantas, mañana cuidas, y la cosecha llega — pero con el tiempo de su lado.",
+    "duracion": "3 min",
+    "videoSrc": "assets/videos/leccion-01.mp4",
+    "poster": "",
+    "captions": "assets/videos/leccion-01.es.vtt",
+    "logro": {
+      "id": "logro-leccion-01",
+      "titulo": "Sembrador",
+      "desc": "Aprendiste qué es invertir."
+    },
+    "preguntaCheck": {
+      "pregunta": "¿Qué describe mejor a invertir?",
+      "opciones": [
+        { "id": "a", "texto": "Apostar a que algo suba mañana", "correcta": false },
+        { "id": "b", "texto": "Sembrar dinero hoy para cosechar con tiempo", "correcta": true },
+        { "id": "c", "texto": "Adivinar qué empresa será famosa", "correcta": false }
+      ]
+    }
+  },
+  {
+    "id": "leccion-02",
+    "titulo": "El interés compuesto, explicado simple",
+    "resumen": "Cuando tu dinero también genera dinero. Por qué empezar pronto importa.",
+    "cuerpo": "El interés compuesto es cuando lo que ganas también empieza a ganar. Si inviertes $100 y ganan $5, el próximo año esos $105 son los que pueden crecer. Suena pequeño, pero año tras año el efecto se acumula. Por eso empezar pronto, aunque sea con poco, casi siempre vale más que esperar a tener mucho.",
+    "duracion": "4 min",
+    "videoSrc": "assets/videos/leccion-02.mp4",
+    "poster": "",
+    "captions": "assets/videos/leccion-02.es.vtt",
+    "logro": {
+      "id": "logro-leccion-02",
+      "titulo": "Maestro del compuesto",
+      "desc": "Entendiste cómo crece el dinero con el tiempo."
+    },
+    "preguntaCheck": {
+      "pregunta": "¿Qué hace especial al interés compuesto?",
+      "opciones": [
+        { "id": "a", "texto": "Que las ganancias también empiezan a generar ganancias", "correcta": true },
+        { "id": "b", "texto": "Que es más rápido que el simple", "correcta": false },
+        { "id": "c", "texto": "Que sólo aplica a los bancos", "correcta": false }
+      ]
+    }
+  },
+  {
+    "id": "leccion-03",
+    "titulo": "¿Qué son las acciones y los ETFs?",
+    "resumen": "Pedacitos de empresas y canastas que las agrupan, en plain Spanish.",
+    "cuerpo": "Una acción es un pedacito de una empresa. Si compras una acción de una empresa que vende bien, te toca una pequeña parte de ese éxito. Un ETF es como una canasta llena de muchas acciones a la vez. En vez de elegir solo una empresa, compras un pedacito de muchas. Eso te ayuda a no depender de una sola y a estar más tranquilo cuando una sube y otra baja.",
+    "duracion": "4 min",
+    "videoSrc": "assets/videos/leccion-03.mp4",
+    "poster": "",
+    "captions": "assets/videos/leccion-03.es.vtt",
+    "logro": {
+      "id": "logro-leccion-03",
+      "titulo": "Conoce el mercado",
+      "desc": "Aprendiste qué son acciones y ETFs."
+    },
+    "preguntaCheck": {
+      "pregunta": "¿Qué es un ETF, en pocas palabras?",
+      "opciones": [
+        { "id": "a", "texto": "Una sola acción muy especial", "correcta": false },
+        { "id": "b", "texto": "Una canasta con muchas acciones adentro", "correcta": true },
+        { "id": "c", "texto": "Un préstamo del banco", "correcta": false }
+      ]
+    }
+  },
+  {
+    "id": "leccion-04",
+    "titulo": "Acciones fraccionarias: empezar con poco",
+    "resumen": "No necesitas comprar una acción entera. Puedes empezar con $5 o $10.",
+    "cuerpo": "Antes, para invertir en una empresa grande necesitabas comprar una acción completa, y eso podía costar cientos de dólares. Hoy puedes comprar fracciones. Si una acción cuesta $200 y tú pones $20, te toca una décima parte. Tu dinero trabaja igual: si la empresa crece 10%, tu pedacito crece 10%. Así, todos podemos sembrar sin importar el tamaño del aporte.",
+    "duracion": "3 min",
+    "videoSrc": "assets/videos/leccion-04.mp4",
+    "poster": "",
+    "captions": "assets/videos/leccion-04.es.vtt",
+    "logro": {
+      "id": "logro-leccion-04",
+      "titulo": "Empezar con poco",
+      "desc": "Sabes que cualquier monto cuenta."
+    },
+    "preguntaCheck": {
+      "pregunta": "Si una acción cuesta $200 y pones $20, ¿qué tienes?",
+      "opciones": [
+        { "id": "a", "texto": "Una décima parte de una acción", "correcta": true },
+        { "id": "b", "texto": "Una acción completa", "correcta": false },
+        { "id": "c", "texto": "Diez acciones", "correcta": false }
+      ]
+    }
+  },
+  {
+    "id": "leccion-05",
+    "titulo": "Remesas inteligentes",
+    "resumen": "Cómo enviar dinero a casa con buen tipo de cambio y comisiones honestas.",
+    "cuerpo": "Mandar dinero a la familia no debería costarte una fortuna en comisiones. Las plataformas modernas como Riqueza usan rieles digitales más directos: menos intermediarios, mejor tipo de cambio, comisión clara desde el inicio. Pequeñas diferencias mensuales se vuelven muchas comidas extras para los tuyos al final del año.",
+    "duracion": "3 min",
+    "videoSrc": "assets/videos/leccion-05.mp4",
+    "poster": "",
+    "captions": "assets/videos/leccion-05.es.vtt",
+    "logro": {
+      "id": "logro-leccion-05",
+      "titulo": "Remesa con cabeza",
+      "desc": "Entiendes cómo ahorrar al enviar."
+    },
+    "preguntaCheck": {
+      "pregunta": "¿Qué debes comparar al elegir cómo enviar dinero?",
+      "opciones": [
+        { "id": "a", "texto": "Sólo la velocidad", "correcta": false },
+        { "id": "b", "texto": "Tipo de cambio y comisión, las dos cosas", "correcta": true },
+        { "id": "c", "texto": "El color de la app", "correcta": false }
+      ]
+    }
+  },
+  {
+    "id": "leccion-06",
+    "titulo": "Cómo prepararte para comprar casa",
+    "resumen": "Los pasos calmados que te llevan del sueño a las llaves en la mano.",
+    "cuerpo": "Comprar casa no se trata sólo del enganche. Se trata de construir confianza con el sistema financiero: pagar a tiempo, mantener tu historial limpio, ahorrar con constancia y mostrar ingresos estables. Cada aporte mensual y cada pago de tarjeta a tiempo te acerca un paso. Riqueza está aquí para acompañar ese camino, sin promesas mágicas.",
+    "duracion": "5 min",
+    "videoSrc": "assets/videos/leccion-06.mp4",
+    "poster": "",
+    "captions": "assets/videos/leccion-06.es.vtt",
+    "logro": {
+      "id": "logro-leccion-06",
+      "titulo": "Camino a casa",
+      "desc": "Conoces los pasos para prepararte."
+    },
+    "preguntaCheck": {
+      "pregunta": "¿Qué ayuda más a calificar para un préstamo de vivienda?",
+      "opciones": [
+        { "id": "a", "texto": "Tener suerte", "correcta": false },
+        { "id": "b", "texto": "Historial limpio, ingreso estable y ahorro constante", "correcta": true },
+        { "id": "c", "texto": "Cambiar de banco cada año", "correcta": false }
+      ]
+    }
+  }
+]

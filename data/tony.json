@@ -1,0 +1,69 @@
+{
+  "user": {
+    "nombre": "Tony",
+    "nombreCompleto": "Antonio Reyes",
+    "edad": 31,
+    "ciudad": "Houston, TX",
+    "origen": "Honduras",
+    "ocupacion": "Logística y almacén",
+    "inicial": "T"
+  },
+  "perfil": {
+    "tipo": "Moderado",
+    "objetivo": "familia",
+    "horizonte": "10+ años",
+    "aporteMensual": 200
+  },
+  "banco": {
+    "vinculado": true,
+    "nombre": "Banco Confianza",
+    "ultimos4": "4821"
+  },
+  "saldo": 1250.00,
+  "cartera": {
+    "holdings": [
+      { "ticker": "VOO", "shares": 0.4123, "costBasis": 175.00 },
+      { "ticker": "BND",  "shares": 0.3210, "costBasis": 25.00 }
+    ],
+    "history": [
+      { "mes": "Ene", "valor": 200.00 },
+      { "mes": "Feb", "valor": 198.40 },
+      { "mes": "Mar", "valor": 205.20 },
+      { "mes": "Abr", "valor": 211.80 },
+      { "mes": "May", "valor": 218.40 },
+      { "mes": "Jun", "valor": 224.10 }
+    ]
+  },
+  "constancia": {
+    "meses": 3,
+    "ultimoAporte": "2026-06-01"
+  },
+  "logros": [
+    { "id": "primer-paso", "titulo": "Primer paso", "desc": "Diste el primer paso. Bienvenido a Riqueza.", "fecha": "2026-03-12" }
+  ],
+  "recipientesPredeterminados": [
+    {
+      "id": "marta",
+      "nombre": "Doña Marta",
+      "relacion": "Mamá",
+      "ciudad": "San Pedro Sula",
+      "pais": "Honduras",
+      "metodo": "Depósito a cuenta",
+      "inicial": "M"
+    }
+  ],
+  "tarjeta": {
+    "solicitada": false,
+    "aprobada": false,
+    "ultimos4": "0428",
+    "cashbackPct": 2,
+    "cashbackAcumulado": 0,
+    "autoInvertir": false,
+    "compras": []
+  },
+  "remesas": [],
+  "lecciones": {
+    "completadas": [],
+    "actual": 1
+  }
+}
